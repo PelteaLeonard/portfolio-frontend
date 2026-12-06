@@ -21,7 +21,7 @@ interface IIcon {
 interface ICardProps {
   projectName: string;
   gitHubUrl: string;
-  liveSite: string;
+  liveSite?: string;
   projectImage: string;
   icons: IIcon[];
 }
@@ -31,18 +31,20 @@ function Card(props: ICardProps) {
 
   return (
     <MainContainer>
-      <Image src={projectImage} alt="quiz" />
+      <Image src={projectImage} alt={projectName} />
       <LinksContainer>
         <Tooltip title="Link to github repo">
           <Link to={gitHubUrl}>
             <GithubIcon />
           </Link>
         </Tooltip>
-        <Tooltip title="Link to live site">
-          <Link to={liveSite}>
-            <ShareIcon />
-          </Link>
-        </Tooltip>
+        {liveSite && (
+          <Tooltip title="Link to live site">
+            <Link to={liveSite}>
+              <ShareIcon />
+            </Link>
+          </Tooltip>
+        )}
       </LinksContainer>
       <DetailsContainer>
         <TitleContainer>{projectName}</TitleContainer>
