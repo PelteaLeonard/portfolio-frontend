@@ -1,5 +1,3 @@
-import { createContact } from "../../../../features/contacts/thunks";
-import { useAppDispatch } from "../../../../store";
 import { useState, ChangeEvent, FormEvent } from "react";
 import {
   Form,
@@ -11,6 +9,8 @@ import {
   FieldsContainer,
 } from "./styles";
 
+const CONTACT_EMAIL = "leonard.peltea@yahoo.com";
+
 const defaultData = {
   firstName: "",
   lastName: "",
@@ -19,8 +19,6 @@ const defaultData = {
 };
 
 function ContactForm() {
-  const dispatch = useAppDispatch();
-
   const [data, setData] = useState(defaultData);
 
   const [errors, setErrors] = useState(defaultData);
@@ -112,7 +110,12 @@ function ContactForm() {
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    dispatch(createContact(data));
+    const subject = `Portfolio message from ${data.firstName} ${data.lastName}`;
+    const body = `${data.message}\n\n${data.firstName} ${data.lastName}\n${data.email}`;
+
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+      subject
+    )}&body=${encodeURIComponent(body)}`;
 
     setData(defaultData);
   };
