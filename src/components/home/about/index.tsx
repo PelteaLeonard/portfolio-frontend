@@ -23,19 +23,19 @@ function About() {
           <Paragraph>Hello, my name is</Paragraph>
           <Name>Leonard Peltea</Name>
           <Paragraph>
-            Dynamic and results-driven professional with strong foundation in
-            web development technologies, including HTML, CSS, JavaScript,
-            React, Node.js and Prisma.
+            Front-End Developer and 3rd-year Computer Science student at Ovidius
+            University of Constanța. I build web apps with React and TypeScript,
+            with Node.js on the backend.
           </Paragraph>
           <Paragraph>
-            Proficient in creating responsive and user-friendly web interfaces
-            by translating design mockups into interactive and functional
-            websites.
+            Right now I'm building a scheduling dashboard for a delivery
+            company, and for my bachelor's thesis, a browser app that recognises
+            Romanian Sign Language from a webcam and turns it into text and
+            speech.
           </Paragraph>
           <Paragraph>
-            Eager to contribute to dynamic projects, leveraging creativity and
-            technical skills to enhance user engagement and contribute
-            positively to team objectives
+            Before tech, I spent 8 years in logistics and manufacturing in the
+            UK, which taught me reliability and how to work under pressure.
           </Paragraph>
         </DescriptionContainer>
         <ResumeButton>Resume</ResumeButton>
