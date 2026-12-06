@@ -13,6 +13,13 @@ import {
 } from "./styled";
 
 function About() {
+  const handleDownloadResume = () => {
+    const link = document.createElement("a");
+    link.href = "/files/cv.docx";
+    link.download = "Leonard Peltea CV.docx";
+    link.click();
+  };
+
   return (
     <Section id="about">
       <DetailsContainer>
@@ -38,7 +45,9 @@ function About() {
             UK, which taught me reliability and how to work under pressure.
           </Paragraph>
         </DescriptionContainer>
-        <ResumeButton>Resume</ResumeButton>
+        <ResumeButton type="button" onClick={handleDownloadResume}>
+          Resume
+        </ResumeButton>
       </DetailsContainer>
       <ImageWrapper>
         <Image src={profileImage} alt="profile image"></Image>
