@@ -1,4 +1,4 @@
-import { FaDiscord, FaFacebook, FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { FaFacebook, FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import {
   AnchorLink,
   RouterLinksContainer,
@@ -20,7 +20,9 @@ function Footer() {
           <AnchorLink href="#about">About me</AnchorLink>
           <AnchorLink href="#experience">Experience</AnchorLink>
           <AnchorLink href="#projects">Project</AnchorLink>
-          <AnchorLink href="#resume">Resume</AnchorLink>
+          <AnchorLink href="/files/cv.docx" download="Leonard Peltea CV.docx">
+            Resume
+          </AnchorLink>
           <AnchorLink href="#contact">Contact me</AnchorLink>
         </AnchorLinksContainer>
         <SocialContainer>
@@ -31,14 +33,11 @@ function Footer() {
             <RouterLink to="https://www.instagram.com/iam.leo96/">
               <FaInstagram />
             </RouterLink>
-            <RouterLink to="https://www.linkedin.com/in/leonard-peltea-67bb76213/">
+            <RouterLink to="https://www.linkedin.com/in/leonardpeltea/">
               <FaLinkedin />
             </RouterLink>
             <RouterLink to="https://github.com/PelteaLeonard">
               <FaGithub />
-            </RouterLink>
-            <RouterLink to="Leonard Peltea#2669">
-              <FaDiscord />
             </RouterLink>
           </RouterLinksContainer>
         </SocialContainer>
