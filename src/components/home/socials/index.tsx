@@ -1,6 +1,5 @@
 import {
   Container,
-  DiscordLink,
   FacebookIcon,
   GithubIcon,
   InstagramIcon,
@@ -17,14 +16,11 @@ function Socials() {
       <Link to="https://www.instagram.com/iam.leo96/">
         <InstagramIcon />
       </Link>
-      <Link to="https://www.linkedin.com/in/leonard-peltea-67bb76213/">
+      <Link to="https://www.linkedin.com/in/leonardpeltea/">
         <LinkedinIcon />
       </Link>
       <Link to="https://github.com/PelteaLeonard">
         <GithubIcon />
-      </Link>
-      <Link to="Leonard Peltea#2669">
-        <DiscordLink />
       </Link>
     </Container>
   );
