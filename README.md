@@ -1,27 +1,33 @@
-# React + TypeScript + Vite
+# Leonard Peltea – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site: about me, work experience, selected projects and a contact form.
 
-Currently, two official plugins are available:
+**Live:** https://portfolio-frontend-six-snowy.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Sections
 
-## Expanding the ESLint configuration
+- **About me** – who I am and what I'm working on
+- **Experience** – timeline of my roles
+- **Projects** – cards with the tech stack and links to the code and live demos
+- **Contact** – contact details and a form that opens a pre-filled email
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Tech stack
 
-- Configure the top-level `parserOptions` property like this:
+- React 18 + TypeScript, built with Vite
+- Redux Toolkit + React Redux (toast notifications)
+- React Router 6
+- Material UI 5 + Emotion (styled components), React Icons
+- Deployed on Vercel
 
-```js
-   parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-   },
+## Getting started
+
+```bash
+npm install
+npm run dev
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+Other scripts: `npm run build`, `npm run lint`, `npm run preview`.
+
+## Author
+
+Leonard Peltea · [LinkedIn](https://www.linkedin.com/in/leonardpeltea/) · [GitHub](https://github.com/PelteaLeonard)
