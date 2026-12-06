@@ -23,12 +23,11 @@ export const Title = styled("h1")(({theme}) =>({
 export const CardsContainer = styled("div")(({ theme }) => ({
   display: "grid",
   gridTemplateColumns: "1fr 1fr",
-  gridTemplateRows: "1fr 1fr 1fr",
+  gridAutoRows: "1fr",
   gap: "10px",
   transition: "transform .2s ease",
   [theme.breakpoints.down("sm")]: {
     gridTemplateColumns: "1fr",
-    gridTemplateRows: "repeat(6, 1fr)",
     width: "100%",
   },
 }));
